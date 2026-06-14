@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Sumofdigits</title>
+</head>
+<body>
+    <input type="number" id="n1" placeholder="Enter first Number">
+    <input type="number" id="n2" placeholder="Enter second Number">
+    <button onclick="calculate()">Calculate</button>
+    <h1 id="res"></h1>
+</body>
+<script>
+    function calculate(){
+        let n1=document.getElementById("n1").value;
+        let n2=document.getElementById("n2").value;
+        let sum=Number(n1)+Number(n2);
+        let digitsum=0;
+        while(sum>0){
+            digitsum+=sum%10;
+            sum=Math.floor(sum/10);
+        }
+        
+        if(digitsum%2===0){
+            document.getElementById("res").textContent="Even";
+        }
+        else{
+           document.getElementById("res").textContent="Odd"; 
+        }
+    }
+</script>
+</html>

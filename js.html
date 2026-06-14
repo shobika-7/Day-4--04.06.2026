@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Button Events</title>
+</head>
+
+<body bgcolor="lightblue">
+
+    <h1 align="center">JavaScript Button Events</h1>
+
+    <!-- Click -->
+    <button onclick="clickEvent()">
+        Click Me
+    </button>
+
+    <br><br>
+
+    <!-- Double Click -->
+    <button ondblclick="doubleClickEvent()">
+        Double Click Me
+    </button>
+
+    <br><br>
+
+    <!-- Mouse Enter -->
+    <button onmouseenter="mouseEnterEvent()">
+        Mouse Enter
+    </button>
+
+    <br><br>
+
+    <!-- Mouse Leave -->
+    <button onmouseleave="mouseLeaveEvent()">
+        Mouse Leave
+    </button>
+
+    <br><br>
+
+    <!-- Mouse Over -->
+    <button onmouseover="mouseOverEvent()">
+        Mouse Over
+    </button>
+
+    <br><br>
+
+    <!-- Mouse Out -->
+    <button onmouseout="mouseOutEvent()">
+        Mouse Out
+    </button>
+
+    <br><br>
+
+    <!-- Mouse Down -->
+    <button onmousedown="mouseDownEvent()">
+        Mouse Down
+    </button>
+
+    <br><br>
+
+    <!-- Mouse Up -->
+    <button onmouseup="mouseUpEvent()">
+        Mouse Up
+    </button>
+
+    <br><br>
+
+    <!-- Right Click -->
+    <button oncontextmenu="rightClickEvent()">
+        Right Click Me
+    </button>
+    <!-- Left Click -->
+    <button onclick="leftClick()">
+        Left Click
+    </button>
+
+    <br><br>
+
+    <script>
+
+        function clickEvent() {
+            alert("Button clicked!");
+        }
+
+        function doubleClickEvent() {
+            alert("Button double clicked!");
+        }
+
+        function mouseEnterEvent() {
+            alert("Mouse entered the button!");
+        }
+
+        function mouseLeaveEvent() {
+            alert("Mouse left the button!");
+        }
+
+        function mouseOverEvent() {
+            alert("Mouse is over the button!");
+        }
+
+        function mouseOutEvent() {
+            alert("Mouse moved out!");
+        }
+
+        function mouseDownEvent() {
+            alert("Mouse button pressed!");
+        }
+
+        function mouseUpEvent() {
+            alert("Mouse button released!");
+        }
+
+        function rightClickEvent() {
+            alert("Right click detected!");
+        }
+
+        function leftClick() {
+            alert(5+7);
+        }
+
+    </script>
+
+</body>
+</html>

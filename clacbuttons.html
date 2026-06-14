@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+
+<body bgcolor="#dbe4f0">
+
+    <center>
+
+        <br><br><br>
+
+        <table bgcolor="white" cellpadding="30" width="350">
+
+            <tr>
+                <td align="center">
+
+                    <h1>Calculator</h1>
+
+                    <hr width="80%">
+
+                    <p>
+                        Fixed Numbers:
+                        <b>20</b> and <b>10</b>
+                    </p>
+
+                    <br>
+
+                    <button onclick="add()">
+                        ADD
+                    </button>
+
+                    <button onclick="subtract()">
+                        SUBTRACT
+                    </button>
+
+                    <br><br>
+
+                    <button onclick="multiply()">
+                        MULTIPLY
+                    </button>
+
+                    <button onclick="divide()">
+                        DIVIDE
+                    </button>
+
+                </td>
+            </tr>
+
+        </table>
+
+    </center>
+
+    <script>
+
+        function add() {
+            alert("Addition Result = " + (20 + 10));
+        }
+
+        function subtract() {
+            alert("Subtraction Result = " + (20 - 10));
+        }
+
+        function multiply() {
+            alert("Multiplication Result = " + (20 * 10));
+        }
+
+        function divide() {
+            alert("Division Result = " + (20 / 10));
+        }
+
+    </script>
+
+</body>
+</html>

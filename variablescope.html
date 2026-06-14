@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+</body>
+<!--var let const-->
+<script>
+    /*var is redeclarable and reassighnable*/
+    var a=200;
+    console.log(a);
+    var a=300;
+    console.log(a);
+    a=111;
+    /*let is reassighnable*/
+    console.log(a);
+    let b=555;
+    console.log("b"+b);
+    b=890;
+    /*const is not redeclarable and reassighnable*/
+    console.log("b"+b);
+    const c=123;
+    console.log("c"+c);
+    /*var-global scope and let,const is local scope*/
+    if(true){
+        var a="var is inside block";
+        let b="let inside block";
+        const d="const inside block";
+    }
+    console.log(a);/*will display*/
+    console.log(d);/*will show error*/
+</script>
+</html>

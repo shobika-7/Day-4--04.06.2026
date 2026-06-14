@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>console</title>
+</head>
+<body>
+    <button onclick="handleclick()">ClickMe</button>
+    <h1 style="color: blue"; id="res"></h1>
+    <script>
+        function handleclick(){
+            let x=200;
+            if(x===200){
+                console.log("Its 200");
+                document.getElementById("res").textContent="Its 200";
+            }
+            else if(x<200){
+                console.log("Its less than 200");
+                document.getElementById("res").textContent="Its less than 200";
+            }
+            else{
+                console.log("Its greater than 200");
+                document.getElementById("res").textContent="Its greater than 200";
+                
+            }
+        }
+    </script>
+</body>
+</html>
